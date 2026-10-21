@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "certbot-dns-realtimeregister"
+version = "0.1.0"
+description = "Realtime Register DNS Authenticator plugin for Certbot"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "Apache-2.0" }
+dependencies = [
+    "certbot>=2.0",
+    "requests>=2.20",
+]
+
+[project.optional-dependencies]
+test = ["pytest", "requests-mock"]
+
+[project.entry-points."certbot.plugins"]
+dns-realtimeregister = "certbot_dns_realtimeregister._internal.dns_realtimeregister:Authenticator"
+
+[tool.setuptools.packages.find]
+include = ["certbot_dns_realtimeregister*"]
