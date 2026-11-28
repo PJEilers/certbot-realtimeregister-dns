@@ -15,7 +15,8 @@ certbot plugins                             # should list dns-realtimeregister
 
 ## Credentials
 
-Create an API key on your profile page in the Realtime Register portal
+Create an API key (the user bound to the API key needs the `UPDATE_DNS_ZONE` permission)
+on your profile page in the Realtime Register portal
 (see [Access and Authentication](https://dm.realtimeregister.com/docs/api/access)),
 then copy [`credentials.ini.example`](credentials.ini.example) and fill in your key:
 
